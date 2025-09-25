@@ -1,0 +1,904 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAAS landing Page</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Top Navigation Bar -->
+<nav class="navbar navbar-expand-lg luxury-navbar fixed-top">
+  <div class="container">
+    <!-- Brand -->
+    <a class="navbar-brand fw-bold" href="#">FashionSaaS</a>
+
+    <!-- Toggler for mobile -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Nav Links -->
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav align-items-center">
+        <li class="nav-item">
+          <a class="nav-link" href="#features">Features</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#pricing">Pricing</a>
+        </li>
+        <li class="nav-item">
+          <!-- Site Description Button -->
+          <a href="#site-description" class="btn btn-site-desc ms-3">Site Description</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  <!-- About Section -->
+<section id="about" class="about-section py-5">
+  <div class="container text-center">
+    <h2 class="about-title mb-4">About This Project</h2>
+    <p class="about-text lead mb-4">
+      This website is a real-life project, I added it to my content writing portfolio, created to demonstrate how strategic copy can shape the identity of a modern SaaS brand. Every section — from the bold hero headline to the persuasive pricing copy and the urgency‑driven call‑to‑action — has been carefully crafted to show how words can do more than inform: they can inspire action.
+    </p>
+    <p class="about-text mb-4">
+      The written content highlights <strong>clarity and flow</strong>, <strong>persuasive storytelling</strong>, and a <strong>premium tone</strong> that positions the brand as trustworthy and innovative. This site showcases my ability to write across multiple formats — hero copy, features, testimonials, pricing, and CTAs — all structured to guide visitors toward conversion.
+    </p>
+    <p class="about-quote fst-italic fw-semibold">
+      “This project isn’t just a mockup — it’s a demonstration of how I approach content writing: with strategy, creativity, and a focus on results.”
+    </p>
+  </div>
+</section>
+
+<style>
+  /* About Section Styling */
+  .about-section {
+    background: linear-gradient(135deg, #0f172a, #1e3a8a, #4f46e5);
+    color: #f9fafb;
+    border-radius: 24px;
+    margin: 60px auto;
+    max-width: 1100px;
+    padding: 80px 30px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+    position: relative;
+    overflow: hidden;
+  }
+
+  /* Animated gradient glow overlay */
+  .about-section::before {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: conic-gradient(from 180deg, #4f46e5, #3b82f6, #06b6d4, #4f46e5);
+    animation: spin 20s linear infinite;
+    opacity: 0.15;
+    z-index: 0;
+  }
+  @keyframes spin {
+    100% { transform: rotate(360deg); }
+  }
+
+  
+.about-title {
+    font-size: 2.5rem;
+    font-weight: 900;
+    background: linear-gradient(90deg, #ffffff, #c7d2fe);
+    background-clip: text;            /* standard fallback (helps validators) */
+    -webkit-background-clip: text;    /* WebKit prefixed */
+    -webkit-text-fill-color: transparent; /* required on WebKit to show gradient */
+    color: transparent;               /* generic fallback */
+    position: relative;
+    z-index: 1;
+    margin-bottom: 30px;
+}
+
+  .about-text {
+    font-size: 1.15rem;
+    line-height: 1.8;
+    color: #e0e7ff;
+    position: relative;
+    z-index: 1;
+  }
+
+  .about-quote {
+    font-size: 1.2rem;
+    color: #facc15;
+    margin-top: 40px;
+    position: relative;
+    z-index: 1;
+    text-shadow: 0 0 12px rgba(250,204,21,0.6);
+  }
+</style>
+
+
+<style>
+  /* Luxury Navbar */
+  .luxury-navbar {
+    background: rgba(15, 23, 42, 0.85);
+    backdrop-filter: blur(12px);
+    padding: 15px 0;
+  }
+  .navbar-brand {
+  font-size: 1.5rem;
+  background: linear-gradient(135deg, #4f46e5, #3b82f6);
+  background-clip: text;            /* unprefixed fallback */
+  -webkit-background-clip: text;    /* WebKit prefixed */
+  -webkit-text-fill-color: transparent; /* required for WebKit */
+  color: transparent;               /* generic fallback */
+}
+  .nav-link {
+    color: #e5e7eb !important;
+    margin: 0 10px;
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+  }
+  .nav-link:hover {
+    color: #ffffff !important;
+    text-shadow: 0 0 8px rgba(79,70,229,0.8);
+  }
+
+  /* Site Description Button */
+  .btn-site-desc {
+    background: linear-gradient(135deg, #4f46e5, #3b82f6);
+    color: white !important;
+    border-radius: 50px;
+    padding: 8px 20px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 20px rgba(79,70,229,0.4);
+  }
+  .btn-site-desc:hover {
+    background: linear-gradient(135deg, #4338ca, #2563eb);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 28px rgba(79,70,229,0.6);
+  }
+
+  /* Offset for fixed navbar */
+  body {
+    padding-top: 80px;
+  }
+</style>
+
+    <style>
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #4f46e5, #3b82f6);
+      color: white;
+      padding: 120px 0;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero h1 {
+      font-size: 3.2rem;
+      font-weight: 800;
+      line-height: 1.2;
+    }
+    .hero p {
+      font-size: 1.25rem;
+      margin-top: 20px;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .btn-cta {
+      margin-top: 30px;
+      padding: 14px 36px;
+      font-size: 1.1rem;
+      border-radius: 50px;
+      font-weight: 600;
+    }
+    .hero-img {
+      margin-top: 50px;
+      max-width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+    }
+
+    /* Problem-Solution */
+    .problem-solution {
+      padding: 100px 0;
+      background-color: #f9fafb;
+    }
+    .problem-solution h2 {
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+    .problem-solution p.lead {
+      color: #4b5563;
+      max-width: 850px;
+      margin: 0 auto 40px;
+    }
+
+    /* Features */
+    .feature-box {
+      background: white;
+      border-radius: 12px;
+      padding: 40px 25px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      height: 100%;
+    }
+    .feature-box:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 28px rgba(0,0,0,0.1);
+    }
+    .feature-icon {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      color: #4f46e5;
+    }
+
+    /* Trust Section */
+    .trust {
+      background: #111827;
+      color: white;
+      padding: 60px 0;
+      text-align: center;
+    }
+    .trust h5 {
+      margin-bottom: 30px;
+      font-weight: 600;
+    }
+    .trust-logos img {
+      max-height: 50px;
+      margin: 0 20px;
+      opacity: 0.8;
+      transition: opacity 0.3s ease;
+    }
+    .trust-logos img:hover {
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <section class="hero d-flex align-items-center justify-content-center">
+    <div class="container">
+      <h1>Fast, Affordable & Secure Delivery for Fashion Businesses</h1>
+      <p>Our SaaS platform empowers fashion designers and sales teams to streamline orders, ensure safe payments, and deliver quality service—at lower costs and faster speeds.</p>
+      <a href="#solution" class="btn btn-light btn-cta shadow"> Get Started Now</a>
+      <!-- Mockup Image -->
+      <img src="https://i.postimg.cc/yYX7V2Jb/Free-fashion-branding-mockup.jpg" alt="Product Mockup" class="hero-img img-fluid mt-5">
+    </div>
+  </section>
+
+  <!-- Problem & Solution Section -->
+  <section id="solution" class="problem-solution text-center">
+    <div class="container">
+      <h2>The Challenge</h2>
+      <p class="lead">Fashion designers and sales teams often face slow deliveries, high costs, and unreliable payment systems that damage customer trust and growth. These bottlenecks limit creativity, reduce sales, and frustrate clients.</p>
+
+      <h2 class="mt-5">Our Solution</h2>
+      <p class="lead">We provide a smooth, all‑in‑one SaaS platform that ensures fast delivery, affordable operations, safe payments, and guaranteed quality service. With us, you can focus on design and sales while we handle the heavy lifting.</p>
+
+      <div class="row mt-5 g-4">
+        <div class="col-md-3">
+          <div class="feature-box h-100">
+            <div class="feature-icon">⚡</div>
+            <h5>Fast Delivery</h5>
+            <p>Accelerate your supply chain and delight customers with on‑time delivery every time.</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="feature-box h-100">
+            <div class="feature-icon">💰</div>
+            <h5>Low Cost</h5>
+            <p>Cut operational expenses with optimized logistics and smart automation.</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="feature-box h-100">
+            <div class="feature-icon">🔒</div>
+            <h5>Safe Payment</h5>
+            <p>Secure, transparent transactions that build trust with every client interaction.</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="feature-box h-100">
+            <div class="feature-icon">⭐</div>
+            <h5>Quality Service</h5>
+            <p>Deliver consistent, reliable service that strengthens your brand reputation.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Section -->
+  <section class="trust">
+    <div class="container">
+      <h5>Trusted by Leading Fashion Brands</h5>
+      <div class="trust-logos d-flex justify-content-center flex-wrap">
+        <img src="https://i.postimg.cc/PfbqxC9y/Louis-Vuitton-1.png" alt="Brand 1">
+        <img src="https://i.postimg.cc/BbnR47Rd/gucci-logo-png.png" alt="Brand 2">
+        <img src="https://i.postimg.cc/8zR4XB0W/1-Coco-Chanel.jpg" alt="Brand 3">
+        <img src="https://i.postimg.cc/tgVxmXTc/logo-boutique.jpg" alt="Brand 4">
+      </div>
+    </div>
+  </section>
+
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f9fafb;
+      color: #1f2937;
+    }
+    h2 {
+      font-weight: 800;
+      color: #111827;
+    }
+
+    /* Section Titles */
+    .section-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 20px;
+  background: linear-gradient(135deg, #4f46e5, #3b82f6);
+  background-clip: text;            /* standard (fallback) */
+  -webkit-background-clip: text;    /* WebKit prefixed */
+  -webkit-text-fill-color: transparent; /* required on WebKit to show gradient */
+  color: transparent;               /* generic fallback */
+}
+
+    /* Testimonials */
+    .testimonials {
+      background: linear-gradient(135deg, #eef2ff, #f9fafb);
+      padding: 120px 0;
+      position: relative;
+      overflow: hidden;
+    }
+    .testimonial-card {
+      background: rgba(255,255,255,0.85);
+      backdrop-filter: blur(12px);
+      border-radius: 20px;
+      padding: 40px 30px;
+      box-shadow: 0 12px 40px rgba(0,0,0,0.1);
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+    .testimonial-card:hover {
+      transform: translateY(-12px) scale(1.02);
+      box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+    }
+    .testimonial-card p {
+      font-size: 1.1rem;
+      color: #374151;
+      font-style: italic;
+    }
+    .client-info {
+      margin-top: 25px;
+      display: flex;
+      align-items: center;
+    }
+    .client-info img {
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      margin-right: 15px;
+      border: 4px solid #4f46e5;
+    }
+    .client-info h6 {
+      margin: 0;
+      font-weight: 700;
+    }
+    .client-info small {
+      color: #6b7280;
+    }
+
+    /* Product Demo */
+    .product-demo {
+      padding: 120px 0;
+      background: #ffffff;
+      position: relative;
+    }
+    .product-demo h2 {
+      font-weight: 800;
+      margin-bottom: 20px;
+    }
+    .product-demo p.lead {
+      color: #4b5563;
+      margin-bottom: 30px;
+    }
+    .demo-steps li {
+      font-size: 1.15rem;
+      margin-bottom: 18px;
+      color: #374151;
+      position: relative;
+      padding-left: 30px;
+    }
+    .demo-steps li::before {
+      content: "✔";
+      position: absolute;
+      left: 0;
+      color: #4f46e5;
+      font-weight: bold;
+    }
+    .btn-demo {
+      background: linear-gradient(135deg, #4f46e5, #3b82f6);
+      color: white;
+      border: none;
+      border-radius: 50px;
+      padding: 16px 40px;
+      font-weight: 600;
+      font-size: 1.1rem;
+      transition: all 0.3s ease;
+      box-shadow: 0 6px 20px rgba(79,70,229,0.4);
+    }
+    .btn-demo:hover {
+      background: linear-gradient(135deg, #4338ca, #2563eb);
+      transform: translateY(-3px);
+      box-shadow: 0 10px 28px rgba(79,70,229,0.5);
+    }
+    .demo-img {
+      border-radius: 20px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+      transition: transform 0.4s ease;
+    }
+    .demo-img:hover {
+      transform: scale(1.05) rotate(-1deg);
+    }
+
+    /* hero image section */
+     .hero-img {
+      margin-top: 50px;
+      max-width: 100%;
+     width: 100%;
+     max-width: 720px;        /* cap image width on large screens */
+     height: auto;
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+      border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+    }
+
+    /* slightly larger cap on very wide screens (optional) */
+    @media (min-width: 1400px) {
+     .hero-img { max-width: 900px; }
+   }
+  </style>
+</head>
+<body>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials text-center">
+    <div class="container">
+      <h2 class="section-title mb-5">What Our Clients Say</h2>
+      <div class="row g-5">
+        <div class="col-md-4">
+          <div class="testimonial-card h-100">
+            <p>“This platform cut our delivery times by 40% and gave us peace of mind with secure payments. A true game changer for our sales team.”</p>
+            <div class="client-info">
+              <img src="https://i.postimg.cc/DmVDLfSK/nig-female.jpg" alt="Client 1">
+              <div>
+                <h6>Amaka O.</h6>
+                <small>Fashion Designer</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="testimonial-card h-100">
+            <p>“We’ve saved thousands in logistics costs while keeping our clients happy with faster, reliable service. Highly recommended.”</p>
+            <div class="client-info">
+              <img src="https://i.postimg.cc/pXXkcFt1/img-man.jpg" alt="Client 2">
+              <div>
+                <h6>James K.</h6>
+                <small>Sales Manager</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="testimonial-card h-100">
+            <p>“The quality of service is unmatched. Our customers trust us more because payments are safe and delivery is always on time.”</p>
+            <div class="client-info">
+              <img src="https://i.postimg.cc/4dxmRsNZ/wom-img.jpg" alt="Client 3">
+              <div>
+                <h6>Sophia L.</h6>
+                <small>Boutique Owner</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Demo Section -->
+  <section class="product-demo">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <!-- Demo Text -->
+        <div class="col-lg-6">
+          <h2 class="section-title">See Our Platform in Action</h2>
+          <p class="lead">From order management to secure payments, our SaaS platform gives you everything you need to run your fashion business smoothly. Here’s how it works:</p>
+          <ul class="demo-steps list-unstyled">
+            <li><strong>Step 1:</strong> Sign up and connect your store.</li>
+            <li><strong>Step 2:</strong> Upload your designs and manage orders.</li>
+            <li><strong>Step 3:</strong> Deliver faster with automated logistics and safe payments.</li>
+          </ul>
+          <a href="#" class="btn btn-demo mt-4">🎥 Watch Demo Video</a>
+        </div>
+        <!-- Demo Visual -->
+        <div class="col-lg-6 text-center">
+          <img src="https://i.postimg.cc/vHYMP3TF/fashion-scr.jpg" alt="Product Screenshot" class="img-fluid demo-img">
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+     <!-- Pricing Section -->
+<section class="pricing py-5 position-relative">
+  <div class="container text-center">
+    <h2 class="section-title mb-3">Simple, Transparent Pricing</h2>
+    <p class="lead mb-5">Choose the plan that fits your business. No hidden fees, cancel anytime.</p>
+    
+    <div class="row g-4">
+      
+      <!-- Starter Plan -->
+      <div class="col-md-4">
+        <div class="pricing-card h-100">
+          <h5 class="plan-title">Starter</h5>
+          <h2 class="price">$29<span>/mo</span></h2>
+          <ul class="list-unstyled mt-4 mb-4">
+            <li>✔ 5 Projects</li>
+            <li>✔ Basic Analytics</li>
+            <li>✔ Email Support</li>
+          </ul>
+          <a href="#" class="btn btn-pricing">Get Started</a>
+        </div>
+      </div>
+      
+      <!-- Growth Plan (Most Popular) -->
+      <div class="col-md-4">
+        <div class="pricing-card popular h-100">
+          <div class="ribbon">Most Popular</div>
+          <h5 class="plan-title">Growth</h5>
+          <h2 class="price">$79<span>/mo</span></h2>
+          <ul class="list-unstyled mt-4 mb-4">
+            <li>✔ Unlimited Projects</li>
+            <li>✔ Advanced Analytics</li>
+            <li>✔ Priority Support</li>
+            <li>✔ CRM Integration</li>
+          </ul>
+          <a href="#" class="btn btn-pricing">Start Free Trial</a>
+        </div>
+      </div>
+      
+      <!-- Enterprise Plan -->
+      <div class="col-md-4">
+        <div class="pricing-card h-100">
+          <h5 class="plan-title">Enterprise</h5>
+          <h2 class="price">Custom</h2>
+          <ul class="list-unstyled mt-4 mb-4">
+            <li>✔ Dedicated Account Manager</li>
+            <li>✔ Custom Integrations</li>
+            <li>✔ SLA & Security Compliance</li>
+          </ul>
+          <a href="#" class="btn btn-pricing">Contact Sales</a>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<style>
+  .section-title {
+    font-size: 2.8rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, #4f46e5, #3b82f6);
+
+    /* add standard property + vendor prefixed, then make text transparent for WebKit */
+    background-clip: text;            /* standard fallback */
+    -webkit-background-clip: text;    /* WebKit prefixed */
+    -webkit-text-fill-color: transparent; /* WebKit: show background as text color */
+    color: transparent;               /* generic fallback */
+}
+  .pricing-card {
+    background: rgba(255,255,255,0.85);
+    backdrop-filter: blur(12px);
+    border-radius: 20px;
+    padding: 50px 30px;
+    transition: all 0.4s ease;
+    position: relative;
+    box-shadow: 0 12px 40px rgba(0,0,0,0.08);
+  }
+  .pricing-card:hover {
+    transform: translateY(-12px) scale(1.03);
+    box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+  }
+  .plan-title {
+    font-weight: 700;
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    color: #111827;
+  }
+  .price {
+    font-size: 2.8rem;
+    font-weight: 800;
+    color: #4f46e5;
+  }
+  .price span {
+    font-size: 1rem;
+    color: #6b7280;
+  }
+  .btn-pricing {
+    background: linear-gradient(135deg, #4f46e5, #3b82f6);
+    color: white;
+    border-radius: 50px;
+    padding: 14px 36px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 20px rgba(79,70,229,0.4);
+  }
+  .btn-pricing:hover {
+    background: linear-gradient(135deg, #4338ca, #2563eb);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 28px rgba(79,70,229,0.5);
+  }
+  .popular {
+    border: 2px solid #4f46e5;
+    transform: scale(1.05);
+    z-index: 2;
+  }
+  .ribbon {
+    position: absolute;
+    top: -12px;
+    right: -12px;
+    background: linear-gradient(135deg, #4f46e5, #3b82f6);
+    color: white;
+    padding: 6px 14px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  }
+</style>
+
+
+   <!-- Final CTA Banner -->
+<section class="final-cta d-flex align-items-center justify-content-center text-center">
+  <div class="cta-card p-5">
+    <h2 class="cta-title mb-3">Elevate Your Fashion Business</h2>
+    <p class="cta-subtitle mb-4">Faster delivery. Safer payments. Smarter growth. All in one premium platform.</p>
+    <a href="#" class="btn btn-cta-lg">
+       Start Free Trial <span id="countdown">05:00</span>
+    </a>
+  </div>
+</section>
+
+<style>
+  /* Background with animated gradient */
+  .final-cta {
+    position: relative;
+    min-height: 60vh;
+    background: linear-gradient(135deg, #0f172a, #1e3a8a, #4f46e5);
+    background-size: 400% 400%;
+    animation: gradientShift 15s ease infinite;
+    overflow: hidden;
+  }
+  @keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  /* Glassmorphism card */
+  .cta-card {
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 24px;
+    max-width: 850px;
+    margin: auto;
+    color: white;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+    position: relative;
+    z-index: 2;
+  }
+
+  /* Typography */
+  .cta-title {
+    font-size: 3rem;
+    font-weight: 900;
+    background: linear-gradient(90deg, #ffffff, #c7d2fe);
+    background-clip: text;            /* standard fallback */
+    -webkit-background-clip: text;    /* WebKit prefixed */
+    -webkit-text-fill-color: transparent; /* required for WebKit */
+    color: transparent;               /* generic fallback */
+    text-shadow: 0 4px 30px rgba(79,70,229,0.6);
+}
+  .cta-subtitle {
+    font-size: 1.25rem;
+    color: #e0e7ff;
+    max-width: 650px;
+    margin: 0 auto;
+  }
+
+  /* Premium CTA button */
+  .btn-cta-lg {
+    background: linear-gradient(135deg, #4f46e5, #3b82f6);
+    color: white;
+    border-radius: 50px;
+    padding: 18px 48px;
+    font-weight: 700;
+    font-size: 1.2rem;
+    transition: all 0.4s ease;
+    box-shadow: 0 10px 30px rgba(79,70,229,0.6);
+    position: relative;
+    overflow: hidden;
+  }
+  .btn-cta-lg:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 15px 40px rgba(79,70,229,0.8);
+  }
+
+  /* Countdown styling inside button */
+  #countdown {
+    background: rgba(255,255,255,0.15);
+    border-radius: 12px;
+    padding: 4px 10px;
+    margin-left: 12px;
+    font-weight: 700;
+    font-size: 1rem;
+    color: #fff;
+  }
+</style>
+
+<script>
+  // Countdown Timer (5 minutes)
+  let time = 5 * 60; // 5 minutes in seconds
+  const countdownEl = document.getElementById('countdown');
+
+  function updateCountdown() {
+    const minutes = Math.floor(time / 60);
+    const seconds = time % 60;
+    countdownEl.innerHTML = 
+      `${minutes.toString().padStart(2,'0')}:${seconds.toString().padStart(2,'0')}`;
+    time--;
+    if (time < 0) {
+      clearInterval(timer);
+      countdownEl.innerHTML = "Expired";
+    }
+  }
+
+  updateCountdown();
+  const timer = setInterval(updateCountdown, 1000);
+</script>
+
+  <!-- Luxury Footer -->
+<footer class="luxury-footer text-light pt-5 pb-4">
+  <div class="container">
+    <div class="row gy-4">
+      
+      <!-- Brand -->
+      <div class="col-md-4">
+        <h3 class="brand mb-3">FashionSaaS</h3>
+        <p class="footer-tagline">Empowering designers & sales teams with faster delivery, safer payments, and smarter growth.</p>
+      </div>
+      
+      <!-- Quick Links -->
+      <div class="col-md-2">
+        <h6 class="footer-heading">Company</h6>
+        <ul class="list-unstyled">
+          <li><a href="#">About</a></li>
+          <li><a href="#">Features</a></li>
+          <li><a href="#">Pricing</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      
+      <!-- Legal -->
+      <div class="col-md-2">
+        <h6 class="footer-heading">Legal</h6>
+        <ul class="list-unstyled">
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Cookies</a></li>
+        </ul>
+      </div>
+      
+      <!-- Newsletter -->
+      <div class="col-md-4">
+        <h6 class="footer-heading">Stay Updated</h6>
+        <form class="newsletter-form d-flex">
+          <input type="email" class="form-control me-2" placeholder="Enter your email">
+          <button class="btn btn-subscribe" type="submit">Subscribe</button>
+        </form>
+        <div class="social-icons mt-3">
+          <a href="#"><i class="bi bi-twitter"></i></a>
+          <a href="#"><i class="bi bi-linkedin"></i></a>
+          <a href="#"><i class="bi bi-instagram"></i></a>
+        </div>
+      </div>
+      
+    </div>
+    
+    <hr class="mt-5 mb-3 text-secondary">
+    <div class="text-center small">&copy; 2025 FashionSaaS. All rights reserved.</div>
+  </div>
+</footer>
+
+<style>
+  .luxury-footer {
+    background: #0f172a;
+    font-family: 'Inter', sans-serif;
+  }
+  .brand {
+  font-weight: 900;
+  font-size: 1.8rem;
+  background: linear-gradient(135deg, #4f46e5, #3b82f6);
+  background-clip: text;            /* unprefixed fallback */
+  -webkit-background-clip: text;    /* WebKit prefixed */
+  -webkit-text-fill-color: transparent; /* required for WebKit */
+  color: transparent;               /* generic fallback */
+}
+  .footer-tagline {
+    color: #9ca3af;
+    font-size: 0.95rem;
+  }
+  .footer-heading {
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: #f9fafb;
+  }
+  .luxury-footer a {
+    color: #9ca3af;
+    text-decoration: none;
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+  }
+  .luxury-footer a:hover {
+    color: #ffffff;
+    text-shadow: 0 0 8px rgba(79,70,229,0.8);
+  }
+  .newsletter-form input {
+    border-radius: 50px;
+    border: none;
+    padding: 10px 16px;
+  }
+  .btn-subscribe {
+    background: linear-gradient(135deg, #4f46e5, #3b82f6);
+    border: none;
+    border-radius: 50px;
+    color: white;
+    font-weight: 600;
+    padding: 10px 20px;
+    transition: all 0.3s ease;
+  }
+  .btn-subscribe:hover {
+    background: linear-gradient(135deg, #4338ca, #2563eb);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(79,70,229,0.5);
+  }
+  .social-icons a {
+    font-size: 1.3rem;
+    margin-right: 15px;
+    color: #9ca3af;
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+  }
+  .social-icons a:hover {
+    color: #ffffff;
+    text-shadow: 0 0 8px rgba(79,70,229,0.8);
+  }
+</style>
+
+<!-- Bootstrap Icons (for social media) -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+
+    <script src="script.js"></script>
+    <script src="js/bootstrap.bundle.js"></script>
+</body>
+</html>
